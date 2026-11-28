@@ -1,0 +1,66 @@
+{
+  "title": "The Science of Flow State: How to Reach Peak Performance",
+  "theme_color": "#6C3FC7",
+  "slides": [
+    {
+      "slide_number": 1,
+      "type": "title",
+      "heading": "The Science of Flow State",
+      "body": "How to unlock your brain's peak performance mode — and why it feels so good"
+    },
+    {
+      "slide_number": 2,
+      "type": "content",
+      "heading": "What Is Flow State?",
+      "body": "Flow is a mental state of deep focus where you're fully immersed in an activity. First described by psychologist Mihaly Csikszentmihalyi in the 1970s, it's often called being 'in the zone.' Time distorts, self-consciousness fades, and performance peaks."
+    },
+    {
+      "slide_number": 3,
+      "type": "content",
+      "heading": "The Neuroscience Behind It",
+      "body": "During flow, the prefrontal cortex — responsible for self-monitoring and doubt — temporarily quiets. This phenomenon is called transient hypofrontality. Meanwhile, your brain floods with dopamine, norepinephrine, and anandamide, boosting focus and creativity."
+    },
+    {
+      "slide_number": 4,
+      "type": "content",
+      "heading": "The Challenge–Skill Sweet Spot",
+      "body": "Flow only happens when a task's difficulty matches your skill level. Too easy and you're bored; too hard and you're anxious. The ideal is a task roughly 4% above your current ability — just enough to stretch without overwhelming you."
+    },
+    {
+      "slide_number": 5,
+      "type": "content",
+      "heading": "Four Stages of Flow",
+      "body": "Flow follows a cycle: Struggle (learning, friction), Release (stepping back, letting go), Flow (the zone itself), and Recovery (rest to consolidate gains). Skipping the struggle or recovery stages makes the next flow state harder to reach."
+    },
+    {
+      "slide_number": 6,
+      "type": "content",
+      "heading": "Flow Triggers You Can Control",
+      "body": "Internal triggers include clear goals, immediate feedback, and deep concentration. External triggers include novelty, complexity, and unpredictability in your environment. Eliminating distractions and setting a defined task before you start are the two most reliable entry points."
+    },
+    {
+      "slide_number": 7,
+      "type": "content",
+      "heading": "Why Deep Work Blocks Flow",
+      "body": "Constant notifications, context-switching, and open-plan noise fragment attention before flow can begin. Research shows it takes an average of 23 minutes to regain full focus after an interruption. Protecting unbroken 90-minute blocks is one of the most effective strategies."
+    },
+    {
+      "slide_number": 8,
+      "type": "content",
+      "heading": "Flow Across Different Fields",
+      "body": "Athletes, surgeons, musicians, coders, and writers all experience flow — the brain state is the same regardless of domain. High performers often structure their entire day around engineering these windows, treating flow time as their most valuable resource."
+    },
+    {
+      "slide_number": 9,
+      "type": "content",
+      "heading": "The Dark Side of Flow",
+      "body": "Flow is so rewarding that it can become compulsive. Workaholics, gamers, and extreme athletes frequently chase the state to the detriment of sleep and relationships. Awareness of the recovery stage — and scheduling genuine rest — is essential for long-term sustainability."
+    },
+    {
+      "slide_number": 10,
+      "type": "closing",
+      "heading": "Engineer Your Flow",
+      "body": "Pick one meaningful task, clear distractions, set a 90-minute block, and lean into the initial struggle. Flow isn't a gift — it's a skill you can practice. Start small, stay consistent, and your capacity for peak performance will grow."
+    }
+  ]
+}
