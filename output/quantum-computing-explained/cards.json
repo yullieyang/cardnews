@@ -1,0 +1,66 @@
+{
+  "title": "Quantum Computing Explained",
+  "theme_color": "#6C3FC0",
+  "slides": [
+    {
+      "slide_number": 1,
+      "type": "title",
+      "heading": "Quantum Computing Explained",
+      "body": "How the future of computing goes beyond the limits of 1s and 0s"
+    },
+    {
+      "slide_number": 2,
+      "type": "content",
+      "heading": "What Is a Qubit?",
+      "body": "Classical computers use bits — either 0 or 1. Quantum computers use qubits, which can exist in a superposition of both 0 and 1 simultaneously. This allows quantum computers to process vastly more information at once."
+    },
+    {
+      "slide_number": 3,
+      "type": "content",
+      "heading": "Superposition: Many States at Once",
+      "body": "Superposition lets a qubit represent 0, 1, or any combination at the same time. With just 300 qubits in superposition, you can represent more states simultaneously than there are atoms in the observable universe."
+    },
+    {
+      "slide_number": 4,
+      "type": "content",
+      "heading": "Entanglement: Spooky Action",
+      "body": "When qubits are entangled, the state of one instantly reflects the state of another — no matter the distance between them. Einstein called it 'spooky action at a distance.' It's the key to quantum speed-ups."
+    },
+    {
+      "slide_number": 5,
+      "type": "content",
+      "heading": "Interference: Filtering Right Answers",
+      "body": "Quantum algorithms use interference to amplify paths leading to correct answers while canceling out wrong ones. It's like noise-canceling headphones — but for computation, filtering bad solutions from the solution space."
+    },
+    {
+      "slide_number": 6,
+      "type": "content",
+      "heading": "Why Quantum Computers Are So Cold",
+      "body": "Most quantum processors operate near absolute zero (−273°C) to prevent thermal noise from disrupting fragile qubit states. This 'decoherence' is the biggest engineering challenge in building reliable quantum hardware."
+    },
+    {
+      "slide_number": 7,
+      "type": "content",
+      "heading": "What Quantum Computers Can't Do",
+      "body": "Quantum computers aren't universal speed machines. They excel at specific tasks — optimization, simulation, cryptography — but won't replace your laptop for email or gaming. The goal is hybrid classical-quantum systems."
+    },
+    {
+      "slide_number": 8,
+      "type": "content",
+      "heading": "Real-World Applications",
+      "body": "Drug discovery, logistics optimization, climate modeling, and breaking RSA encryption are top use cases. Google, IBM, and startups are racing to achieve 'quantum advantage' — solving problems no classical computer can."
+    },
+    {
+      "slide_number": 9,
+      "type": "content",
+      "heading": "Where We Are Today",
+      "body": "As of 2026, quantum computers have hundreds to thousands of noisy qubits. Error correction remains unsolved at scale. Full fault-tolerant quantum computing is likely a decade away, but incremental breakthroughs are happening fast."
+    },
+    {
+      "slide_number": 10,
+      "type": "closing",
+      "heading": "The Quantum Era Is Coming",
+      "body": "Quantum computing will reshape cryptography, medicine, and AI. Understanding it now means being ready for the most powerful shift in computing since the microchip."
+    }
+  ]
+}
