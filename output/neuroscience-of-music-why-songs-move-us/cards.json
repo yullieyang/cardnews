@@ -1,0 +1,66 @@
+{
+  "title": "The Neuroscience of Music: Why Songs Move Us",
+  "theme_color": "#C2185B",
+  "slides": [
+    {
+      "slide_number": 1,
+      "type": "title",
+      "heading": "The Neuroscience of Music: Why Songs Move Us",
+      "body": "Science explains why a melody can make you cry, dance, or instantly travel back in time."
+    },
+    {
+      "slide_number": 2,
+      "type": "content",
+      "heading": "Music Hijacks the Reward Circuit",
+      "body": "Listening to music triggers the release of dopamine — the same neurochemical behind food, sex, and drugs. Brain scans show dopamine surges in the nucleus accumbens at the most emotionally powerful moments of a song, the passages that give you chills."
+    },
+    {
+      "slide_number": 3,
+      "type": "content",
+      "heading": "Why Music Gives You Chills",
+      "body": "Those spine-tingling shivers — called 'frisson' — occur when the brain's reward system fires intensely. Research finds about 50% of people experience frisson regularly. It correlates with high openness to experience and a tendency to feel intense emotions deeply."
+    },
+    {
+      "slide_number": 4,
+      "type": "content",
+      "heading": "Music and Memory: The Proustian Effect",
+      "body": "Music activates the hippocampus and the amygdala simultaneously, linking emotion to memory in an unusually potent way. A song from your teens can vividly reconstruct the emotions of that moment — a phenomenon researchers call 'music-evoked autobiographical memories.'"
+    },
+    {
+      "slide_number": 5,
+      "type": "content",
+      "heading": "Synchrony: Why We Move to the Beat",
+      "body": "Humans are among a rare group of animals with the ability to synchronize movement to a beat — called 'beat induction.' This ability is closely linked to vocal learning. The motor cortex couples tightly with auditory areas, making the urge to tap your foot nearly irresistible."
+    },
+    {
+      "slide_number": 6,
+      "type": "content",
+      "heading": "Music as Pain Relief",
+      "body": "Listening to preferred music reduces perceived pain and anxiety in clinical settings. It triggers endorphin release and activates the prefrontal cortex, diverting attention away from pain signals. Hospitals increasingly use music as an adjunct therapy during procedures and recovery."
+    },
+    {
+      "slide_number": 7,
+      "type": "content",
+      "heading": "Why Music Helps Alzheimer's Patients",
+      "body": "Musical memories are stored in regions that Alzheimer's spares longer than others — particularly the medial prefrontal cortex. Even patients who can no longer recognize family members can often sing songs from their youth, offering a profound window into identity and self."
+    },
+    {
+      "slide_number": 8,
+      "type": "content",
+      "heading": "The 'Earworm' Phenomenon",
+      "body": "Involuntary musical imagery — earworms — occur in an estimated 90% of people at least weekly. They are more likely triggered by simple, repetitive melodies and by stress or boredom. The brain treats them like unfinished tasks, looping until it finds 'resolution.'"
+    },
+    {
+      "slide_number": 9,
+      "type": "content",
+      "heading": "Music Therapy: Real Clinical Results",
+      "body": "Neurologic Music Therapy is an evidence-based approach using rhythm to retrain movement in stroke and Parkinson's patients. Rhythmic auditory stimulation significantly improves gait speed and stride length — an effect that drugs alone cannot achieve."
+    },
+    {
+      "slide_number": 10,
+      "type": "closing",
+      "heading": "Music Is Neuroscience in Action",
+      "body": "Every song you love is shaping your brain — reinforcing memories, releasing chemicals, synchronizing neurons. Music is not a luxury; it is a fundamental feature of the human mind. Press play and feel the science."
+    }
+  ]
+}
