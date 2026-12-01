@@ -1,0 +1,66 @@
+{
+  "title": "Nuclear Fusion Energy: The Dawn of Unlimited Clean Power",
+  "theme_color": "#1a6fa8",
+  "slides": [
+    {
+      "slide_number": 1,
+      "type": "title",
+      "heading": "Nuclear Fusion Energy",
+      "body": "The Dawn of Unlimited Clean Power"
+    },
+    {
+      "slide_number": 2,
+      "type": "content",
+      "heading": "What Is Nuclear Fusion?",
+      "body": "Fusion is the process that powers the sun — fusing hydrogen atoms into helium releases enormous energy. Unlike fission, it produces no long-lived radioactive waste and uses fuel available in seawater."
+    },
+    {
+      "slide_number": 3,
+      "type": "content",
+      "heading": "The 70-Year Quest",
+      "body": "Scientists have pursued fusion since the 1950s. The classic joke was 'fusion is always 30 years away' — but recent breakthroughs at NIF and ITER have finally moved it from science fiction to engineering reality."
+    },
+    {
+      "slide_number": 4,
+      "type": "content",
+      "heading": "NIF's Historic Ignition",
+      "body": "In December 2022, the National Ignition Facility achieved fusion ignition — producing more energy from fusion than the laser energy delivered to the target. It was the first time in history this milestone was reached."
+    },
+    {
+      "slide_number": 5,
+      "type": "content",
+      "heading": "How ITER Works",
+      "body": "ITER, under construction in France, is a tokamak — a donut-shaped magnetic chamber that confines plasma at 150 million °C (10× hotter than the sun). It aims to produce 10× more energy than it consumes by the 2030s."
+    },
+    {
+      "slide_number": 6,
+      "type": "content",
+      "heading": "Private Companies Join the Race",
+      "body": "Over 30 private fusion startups — including Commonwealth Fusion Systems, TAE Technologies, and Helion — have raised billions. They aim to build commercial reactors faster than government projects using novel magnet and plasma designs."
+    },
+    {
+      "slide_number": 7,
+      "type": "content",
+      "heading": "The Fuel Is Everywhere",
+      "body": "Fusion uses deuterium (from seawater) and tritium (bred from lithium). One bathtub of seawater contains enough deuterium to equal the energy of 300 litres of gasoline. The fuel supply is effectively unlimited."
+    },
+    {
+      "slide_number": 8,
+      "type": "content",
+      "heading": "Why Fusion Beats Other Clean Energy",
+      "body": "Unlike solar and wind, fusion runs 24/7 regardless of weather. A single fusion plant the size of a city block could power a large city. It emits zero carbon and its only byproduct is helium — an inert, valuable gas."
+    },
+    {
+      "slide_number": 9,
+      "type": "content",
+      "heading": "Challenges That Remain",
+      "body": "Sustaining plasma long enough, managing neutron bombardment of reactor walls, and scaling tritium production are still unsolved engineering challenges. Most experts now expect first commercial fusion power in the 2030–2040 window."
+    },
+    {
+      "slide_number": 10,
+      "type": "closing",
+      "heading": "A Star on Earth",
+      "body": "Fusion energy isn't a dream anymore — it's an engineering challenge we're actively solving. The decade ahead may finally deliver the clean, limitless power source humanity has sought for generations."
+    }
+  ]
+}
