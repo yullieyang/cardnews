@@ -1,0 +1,66 @@
+{
+  "title": "The Rise of AI Agents",
+  "theme_color": "#6C3FD4",
+  "slides": [
+    {
+      "slide_number": 1,
+      "type": "title",
+      "heading": "The Rise of AI Agents",
+      "body": "How software is learning to plan, act, and get things done on its own"
+    },
+    {
+      "slide_number": 2,
+      "type": "content",
+      "heading": "What Is an AI Agent?",
+      "body": "An AI agent is a system that perceives its environment, makes decisions, and takes actions to achieve a goal — without a human directing every step. Unlike a simple chatbot that only responds, an agent can browse the web, write code, send emails, and loop back to check its own work."
+    },
+    {
+      "slide_number": 3,
+      "type": "content",
+      "heading": "From Chatbots to Doers",
+      "body": "Early AI tools answered questions. Agents do tasks. The shift happened when language models gained the ability to call external tools — APIs, search engines, file systems — turning language understanding into real-world action. That seemingly small change opened an entirely new category of software."
+    },
+    {
+      "slide_number": 4,
+      "type": "content",
+      "heading": "The Plan-Act-Observe Loop",
+      "body": "Most agents follow a core loop: (1) Plan what steps are needed, (2) Act by calling a tool or writing output, (3) Observe the result, then repeat. This loop lets an agent recover from errors, adapt to new information, and tackle multi-step problems that a single prompt could never solve."
+    },
+    {
+      "slide_number": 5,
+      "type": "content",
+      "heading": "Memory: Short-Term vs. Long-Term",
+      "body": "Agents have two kinds of memory. Short-term context holds everything in the current session — recent messages, tool results, working notes. Long-term memory, stored externally, lets an agent remember past conversations, user preferences, or accumulated knowledge across many sessions."
+    },
+    {
+      "slide_number": 6,
+      "type": "content",
+      "heading": "Multi-Agent Teams",
+      "body": "Complex jobs are broken across specialist agents: one researches, one codes, one reviews, and an orchestrator coordinates them. Multi-agent architectures dramatically increase what AI can tackle, mirroring how human teams divide and parallelize work. Each sub-agent stays focused; the system stays coherent."
+    },
+    {
+      "slide_number": 7,
+      "type": "content",
+      "heading": "Real-World Uses Today",
+      "body": "AI agents are already handling software engineering (writing and running tests), customer support (resolving tickets end-to-end), scientific research (scanning papers and forming hypotheses), and personal productivity (managing calendars, drafting reports). The scope is widening every month."
+    },
+    {
+      "slide_number": 8,
+      "type": "content",
+      "heading": "The Trust & Safety Challenge",
+      "body": "Agents that act autonomously can also make consequential mistakes — deleting files, sending wrong emails, spending money. The field is developing guardrails: permission scopes, human-in-the-loop checkpoints, and sandboxed environments where agents can be tested safely before being given real capabilities."
+    },
+    {
+      "slide_number": 9,
+      "type": "content",
+      "heading": "What Makes a Great Agent?",
+      "body": "The best agents are reliable, not just capable. They verify their own outputs, ask for clarification before irreversible actions, stay within their defined scope, and explain what they did. Intelligence without trustworthiness is dangerous; trustworthiness without intelligence is useless."
+    },
+    {
+      "slide_number": 10,
+      "type": "closing",
+      "heading": "The Agentic Era Has Begun",
+      "body": "AI agents are turning language models into autonomous collaborators. As tools, memory, and trust frameworks mature, software will increasingly act for us — not just advise us. Understanding how agents work is becoming an essential skill for anyone building the future."
+    }
+  ]
+}
