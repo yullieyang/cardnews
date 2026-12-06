@@ -1,0 +1,66 @@
+{
+  "title": "The Rise of Humanoid Robots in 2026",
+  "theme_color": "#1A6B8A",
+  "slides": [
+    {
+      "slide_number": 1,
+      "type": "title",
+      "heading": "The Rise of Humanoid Robots",
+      "body": "How walking, talking machines are stepping off the factory floor and into everyday life"
+    },
+    {
+      "slide_number": 2,
+      "type": "content",
+      "heading": "From Science Fiction to Factory Floor",
+      "body": "Humanoid robots have moved from Hollywood fantasy to commercial reality. Companies like Figure, Agility Robotics, and Tesla's Optimus project are deploying bipedal robots in real warehouses and manufacturing plants — a milestone once thought decades away."
+    },
+    {
+      "slide_number": 3,
+      "type": "content",
+      "heading": "Why Human Shape Matters",
+      "body": "The human body shape isn't just aesthetic — it's a design choice. Our world is built for humans: stairs, doors, tools, and workspaces all assume a bipedal form with two arms. A human-shaped robot can operate in these environments without redesigning them from scratch."
+    },
+    {
+      "slide_number": 4,
+      "type": "content",
+      "heading": "The AI Brain Behind the Body",
+      "body": "Modern humanoid robots are powered by foundation models trained on video of human movement. This lets them learn tasks through demonstration rather than explicit programming. The same AI breakthroughs that transformed language and image generation are now teaching robots to fold laundry and sort packages."
+    },
+    {
+      "slide_number": 5,
+      "type": "content",
+      "heading": "Real-World Deployments in 2026",
+      "body": "Amazon, BMW, and GXO Logistics are among the early adopters running humanoid robots in live operations. Figure AI's robots are picking and stowing items in fulfillment centers, while Agility's Digit handles tote movement in multi-shift operations — with humans working alongside them."
+    },
+    {
+      "slide_number": 6,
+      "type": "content",
+      "heading": "The Dexterity Challenge",
+      "body": "Walking was solved faster than expected. The harder problem is hands. Manipulating small, irregular objects — a challenge toddlers master by age two — still pushes robots to their limits. Advances in tactile sensors and tendon-driven fingers are closing the gap, but fine dexterity remains the final frontier."
+    },
+    {
+      "slide_number": 7,
+      "type": "content",
+      "heading": "Cost Trajectory: Racing Toward Affordability",
+      "body": "Early humanoid prototypes cost over $1 million each. Aggressive scaling and component commoditization are driving costs down rapidly — analysts project sub-$30,000 units within five years. At that price point, humanoid robots could become as common as industrial machinery is today."
+    },
+    {
+      "slide_number": 8,
+      "type": "content",
+      "heading": "Jobs: Displacement or Transformation?",
+      "body": "The debate over labor impact is heated. Robots currently target dangerous, repetitive, or physically demanding tasks — roles with high injury rates and turnover. Economists are split on net job effects, but most agree the transition will require significant workforce retraining and new safety regulations."
+    },
+    {
+      "slide_number": 9,
+      "type": "content",
+      "heading": "Beyond the Warehouse: What's Next",
+      "body": "Warehouses are just the beginning. Researchers are targeting elder care, disaster response, and even domestic assistance as the next frontiers. A robot that can help an aging person live independently at home could be one of the most socially transformative technologies of the century."
+    },
+    {
+      "slide_number": 10,
+      "type": "closing",
+      "heading": "The Humanoid Era Has Begun",
+      "body": "Humanoid robots are no longer a promise — they are a product. The choices made now about how to deploy, regulate, and integrate them will shape labor, care, and daily life for generations. The robots are here. The real work is figuring out how we live with them."
+    }
+  ]
+}
