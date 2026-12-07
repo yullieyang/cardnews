@@ -1,66 +1,66 @@
 {
   "title": "How Brain-Computer Interfaces Work",
-  "theme_color": "#2563EB",
+  "theme_color": "#2C3E8F",
   "slides": [
     {
       "slide_number": 1,
       "type": "title",
       "heading": "How Brain-Computer Interfaces Work",
-      "body": "The technology turning thoughts into actions — and what it means for humanity"
+      "body": "The technology letting minds control machines"
     },
     {
       "slide_number": 2,
       "type": "content",
       "heading": "What Is a BCI?",
-      "body": "A Brain-Computer Interface (BCI) is a direct communication pathway between the brain and an external device. It reads electrical signals produced by neurons and translates them into commands a computer can understand — no muscles required."
+      "body": "A Brain-Computer Interface (BCI) is a direct communication pathway between the brain and an external device. It captures neural signals and translates them into commands — no muscles required. The result: machines controlled by thought alone."
     },
     {
       "slide_number": 3,
       "type": "content",
-      "heading": "How the Brain Signals Work",
-      "body": "Neurons communicate via tiny electrical impulses called action potentials. When you think about moving your hand, millions of neurons fire in coordinated patterns. BCIs detect these voltage changes — typically measured in microvolts — and decode the intent behind them."
+      "heading": "How the Brain Communicates",
+      "body": "Neurons fire tiny electrical signals called action potentials, measured in microvolts. These patterns carry information across billions of synaptic connections. BCIs detect these patterns and decode their intent."
     },
     {
       "slide_number": 4,
       "type": "content",
-      "heading": "Invasive vs. Non-Invasive BCIs",
-      "body": "Non-invasive BCIs (like EEG headsets) sit on the scalp and are safe but noisy. Invasive BCIs (like Utah arrays or Neuralink's threads) are implanted directly into brain tissue, capturing far cleaner signals with much higher resolution and speed."
+      "heading": "Invasive vs. Non-Invasive",
+      "body": "Non-invasive BCIs like EEG headsets read brainwaves from the scalp with no surgery. Invasive BCIs, like implanted electrode arrays, sit directly in brain tissue for sharper, more precise signals. Semi-invasive options offer a middle ground."
     },
     {
       "slide_number": 5,
       "type": "content",
-      "heading": "Decoding Thoughts with AI",
-      "body": "Raw brain signals are meaningless without interpretation. Machine learning models are trained on thousands of signal samples to map patterns to intentions. The more data the model sees, the better it predicts whether you're thinking 'left,' 'right,' 'click,' or even composing a sentence."
+      "heading": "The Signal Processing Chain",
+      "body": "Raw neural signals are noisy and extremely weak. Amplifiers boost them, filters strip out interference, and algorithms decode intent. Machine learning models improve accuracy over time by learning each user's unique neural fingerprint."
     },
     {
       "slide_number": 6,
       "type": "content",
-      "heading": "Real-World Applications Today",
-      "body": "BCIs already help paralyzed patients type, control robotic arms, and even walk again via spinal stimulators. In 2024–2026, early adopters typed at 40+ words per minute using implanted devices — faster than many people type on a keyboard."
+      "heading": "Neuralink and the Race Forward",
+      "body": "Companies like Neuralink, Synchron, and BrainGate are driving rapid progress. Neuralink's N1 chip packs 1,024 electrodes into a coin-sized implant. Early trials have already enabled paralyzed patients to type and control devices by thought alone."
     },
     {
       "slide_number": 7,
       "type": "content",
-      "heading": "The Bidirectional Frontier",
-      "body": "Next-gen BCIs don't just read the brain — they write to it. Sensory feedback loops allow users to 'feel' a robotic hand gripping an object. This bidirectional communication opens the door to restoring lost senses and even augmenting healthy perception."
+      "heading": "Life-Changing Medical Uses",
+      "body": "BCIs are restoring communication for patients with ALS, paralysis, and locked-in syndrome. Cochlear implants — an early BCI — have already given hearing back to millions. Future targets include restoring limb movement and treating depression."
     },
     {
       "slide_number": 8,
       "type": "content",
-      "heading": "Key Challenges to Overcome",
-      "body": "Long-term implants face scar tissue buildup that degrades signal quality over months. Wireless data bandwidth limits real-time high-resolution readouts. And decoding complex abstract thoughts — not just motor commands — remains an unsolved scientific puzzle."
+      "heading": "The Hard Problems",
+      "body": "The brain treats electrodes as foreign objects, causing signal quality to degrade over time. Biocompatibility, long-term stability, and wireless data transfer remain active research challenges. Neural data privacy and security are emerging ethical frontiers."
     },
     {
       "slide_number": 9,
       "type": "content",
-      "heading": "Ethics and Privacy Concerns",
-      "body": "Brain data is the most intimate data imaginable. Who owns your neural signals? Could employers or insurers demand access? Could governments use BCIs for surveillance? Researchers and policymakers are racing to establish 'neurorights' before the technology outpaces the law."
+      "heading": "Beyond Medicine",
+      "body": "Consumer BCIs could let us control apps, games, and AR overlays with thought. Neural keyboards may eventually surpass physical typing speeds. The boundary between human cognition and digital systems may one day permanently blur."
     },
     {
       "slide_number": 10,
       "type": "closing",
-      "heading": "The Mind-Machine Merge Is Here",
-      "body": "BCIs are no longer science fiction — they are restoring function today and will redefine human capability tomorrow. Understanding this technology now means you're ready for the world it's building."
+      "heading": "Mind Meets Machine",
+      "body": "BCIs are among the most profound fusions of biology and technology ever attempted. Whether restoring lost function or augmenting human potential, the age of neural interfaces has already begun."
     }
   ]
 }
