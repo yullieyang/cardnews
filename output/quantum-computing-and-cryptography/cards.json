@@ -1,66 +1,66 @@
 {
-  "title": "Quantum Computing & Cryptography: The Coming Storm",
-  "theme_color": "#4B0082",
+  "title": "Quantum Computing & Cryptography",
+  "theme_color": "#6B21A8",
   "slides": [
     {
       "slide_number": 1,
       "type": "title",
-      "heading": "Quantum Computing & Cryptography",
-      "body": "The technology that could break the internet's security — and what we're doing about it"
+      "heading": "Quantum Computing Will Break the Internet's Locks",
+      "body": "How the quantum revolution threatens today's encryption — and what we're doing about it"
     },
     {
       "slide_number": 2,
       "type": "content",
-      "heading": "What Is Quantum Computing?",
-      "body": "Unlike classical computers that use bits (0 or 1), quantum computers use qubits that can exist in multiple states simultaneously. This 'superposition' lets them explore millions of solutions at once — making them exponentially faster for certain problems."
+      "heading": "How Encryption Protects You Today",
+      "body": "Most internet security relies on RSA and elliptic-curve cryptography. These methods work by making certain math problems — like factoring huge numbers — practically impossible for classical computers to solve in a reasonable time."
     },
     {
       "slide_number": 3,
       "type": "content",
-      "heading": "How Today's Encryption Works",
-      "body": "Most internet security relies on RSA and elliptic curve cryptography. These are safe because factoring huge numbers takes classical computers billions of years. Your banking, messaging, and browsing all depend on this mathematical hardness."
+      "heading": "What Makes Quantum Computers Different",
+      "body": "Classical computers use bits (0 or 1). Quantum computers use qubits, which can exist in superposition — both 0 and 1 simultaneously. This lets them explore millions of solutions in parallel, dramatically speeding up certain calculations."
     },
     {
       "slide_number": 4,
       "type": "content",
-      "heading": "Shor's Algorithm: The Threat",
-      "body": "In 1994, Peter Shor proved a quantum computer could factor large numbers exponentially faster than any classical machine. A powerful quantum computer running Shor's algorithm could crack RSA encryption in hours — rendering today's security obsolete."
+      "heading": "Shor's Algorithm: The Encryption Killer",
+      "body": "In 1994, mathematician Peter Shor discovered a quantum algorithm that can factor large numbers exponentially faster than any classical method. A powerful enough quantum computer running Shor's algorithm could crack RSA encryption in hours, not millennia."
     },
     {
       "slide_number": 5,
       "type": "content",
-      "heading": "How Far Away Is the Threat?",
-      "body": "Breaking RSA-2048 would require roughly 4,000 stable logical qubits. Current machines have thousands of noisy physical qubits but far fewer stable logical ones. Most experts estimate 10–20 years before cryptographically relevant quantum computers exist."
+      "heading": "How Soon Is the Threat Real?",
+      "body": "Today's quantum computers have hundreds to thousands of noisy qubits, far short of the millions of stable qubits needed to break RSA-2048. Most experts estimate a cryptographically relevant quantum computer is 10–20 years away — but adversaries may already be harvesting encrypted data to decrypt later."
     },
     {
       "slide_number": 6,
       "type": "content",
-      "heading": "\"Harvest Now, Decrypt Later\"",
-      "body": "State actors are already intercepting and storing encrypted data today, planning to decrypt it once quantum computers mature. Sensitive secrets with a 15-year shelf life — government, health, financial records — are at risk right now."
+      "heading": "\"Harvest Now, Decrypt Later\" Attacks",
+      "body": "Nation-states and sophisticated hackers are recording today's encrypted internet traffic. When quantum computers mature, they could unlock that stored data retroactively. Sensitive communications from 2024 could be exposed in 2035 — a ticking time bomb for governments and corporations."
     },
     {
       "slide_number": 7,
       "type": "content",
-      "heading": "Post-Quantum Cryptography (PQC)",
-      "body": "NIST finalized its first post-quantum encryption standards in 2024: CRYSTALS-Kyber for key exchange and CRYSTALS-Dilithium for digital signatures. These are based on lattice math problems that even quantum computers struggle with."
+      "heading": "NIST's Post-Quantum Cryptography Standards",
+      "body": "In 2024, NIST finalized its first post-quantum cryptographic standards: ML-KEM (Kyber), ML-DSA (Dilithium), and SLH-DSA (SPHINCS+). These algorithms are based on hard lattice and hash problems that even quantum computers struggle to solve efficiently."
     },
     {
       "slide_number": 8,
       "type": "content",
       "heading": "The Migration Challenge",
-      "body": "Upgrading global cryptographic infrastructure is a massive undertaking. Every TLS certificate, VPN, SSH key, and code-signing certificate must be replaced. Experts compare it to Y2K — but far more complex and urgent."
+      "body": "Switching to post-quantum cryptography isn't flipping a switch — it requires updating protocols, hardware, software, and certificates across billions of devices. The internet's infrastructure took decades to build; migrating its security layer is a massive global engineering effort."
     },
     {
       "slide_number": 9,
       "type": "content",
-      "heading": "Who Is Already Acting?",
-      "body": "The NSA, Google, Apple, and major cloud providers have begun post-quantum migration. The White House issued a national security memo mandating federal agencies adopt PQC by 2035. The race is on across governments and industry."
+      "heading": "Quantum Key Distribution: The Ultimate Defense",
+      "body": "QKD uses quantum mechanics itself to share encryption keys. Any eavesdropping attempt disturbs the quantum state and is instantly detectable. China's Micius satellite has already demonstrated intercontinental QKD, but wide deployment remains expensive and limited."
     },
     {
       "slide_number": 10,
       "type": "closing",
-      "heading": "The Clock Is Ticking",
-      "body": "Quantum computers will eventually break today's encryption. The good news: post-quantum standards are ready. The urgent work is migrating before adversaries can exploit the gap — and that migration starts now."
+      "heading": "The Quantum Clock Is Ticking",
+      "body": "The race between quantum computing power and post-quantum cryptography adoption is one of the defining security challenges of our era. Update your systems, follow NIST standards, and start planning the quantum-safe transition — the future of digital privacy depends on it."
     }
   ]
 }
