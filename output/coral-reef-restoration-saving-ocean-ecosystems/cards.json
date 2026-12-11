@@ -1,0 +1,66 @@
+{
+  "title": "Coral Reef Restoration: Saving Ocean Ecosystems",
+  "theme_color": "#0077B6",
+  "slides": [
+    {
+      "slide_number": 1,
+      "type": "title",
+      "heading": "Saving Coral Reefs",
+      "body": "Half the world's shallow water corals have died since 1950. Scientists are racing to bring them back."
+    },
+    {
+      "slide_number": 2,
+      "type": "content",
+      "heading": "Why Coral Reefs Matter",
+      "body": "Coral reefs cover less than 1% of the ocean floor but support 25% of all marine species. They protect coastlines from storms, generate $375 billion annually in goods and services, and feed over a billion people worldwide."
+    },
+    {
+      "slide_number": 3,
+      "type": "content",
+      "heading": "The Bleaching Crisis",
+      "body": "When ocean temperatures rise even 1–2°C above normal, corals expel the symbiotic algae (zooxanthellae) living in their tissues, turning ghostly white. Without the algae, corals starve. The 2014–2017 global bleaching event killed 50% of the Great Barrier Reef's corals."
+    },
+    {
+      "slide_number": 4,
+      "type": "content",
+      "heading": "Coral Gardening",
+      "body": "Reef restoration teams collect small coral fragments, attach them to underwater nursery frames or \"trees,\" and grow them for 6–12 months. Thousands of healthy coral fragments are then transplanted back onto damaged reefs. This technique has restored over 100,000 corals in the Florida Keys alone."
+    },
+    {
+      "slide_number": 5,
+      "type": "content",
+      "heading": "Assisted Evolution",
+      "body": "Scientists are selectively breeding \"super corals\" that tolerate higher temperatures. By exposing coral larvae to warmer water and selecting heat-resistant survivors, researchers have produced corals that withstand bleaching events 40% better than their wild counterparts."
+    },
+    {
+      "slide_number": 6,
+      "type": "content",
+      "heading": "Cryopreservation Banks",
+      "body": "The Coral Biobank Alliance is freezing coral sperm and larvae at –196°C in liquid nitrogen, creating a genetic ark for threatened species. These frozen archives let scientists preserve biodiversity today and reintroduce lost coral varieties to recovering reefs in the future."
+    },
+    {
+      "slide_number": 7,
+      "type": "content",
+      "heading": "3D-Printed Reef Structures",
+      "body": "Engineers are designing complex 3D-printed ceramic and limestone reef structures that mimic natural reef geometry. These artificial substrates increase surface area for coral attachment, encourage fish habitat, and can be deployed in areas where the original reef framework has collapsed."
+    },
+    {
+      "slide_number": 8,
+      "type": "content",
+      "heading": "Microbiome Therapy",
+      "body": "Research shows that beneficial bacteria living inside corals can boost their immunity and heat tolerance. Scientists are developing \"probiotic\" bacterial cocktails that can be applied to corals before bleaching events, strengthening their natural defenses much like gut probiotics support human health."
+    },
+    {
+      "slide_number": 9,
+      "type": "content",
+      "heading": "AI and Autonomous Monitoring",
+      "body": "Underwater drones equipped with AI cameras now survey reef health faster than human divers can. Machine learning models identify bleaching, disease, and new coral growth across kilometers of reef in real time, allowing restoration teams to prioritize where intervention is needed most urgently."
+    },
+    {
+      "slide_number": 10,
+      "type": "closing",
+      "heading": "A Race Worth Winning",
+      "body": "Coral reefs can recover — if warming slows and restoration scales up. With every technique from genetic banking to AI monitoring, scientists are giving reefs a fighting chance. The ocean's most biodiverse ecosystems are wounded, but not beyond saving."
+    }
+  ]
+}
