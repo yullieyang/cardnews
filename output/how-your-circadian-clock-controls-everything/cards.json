@@ -1,0 +1,66 @@
+{
+  "title": "How Your Circadian Clock Controls Everything",
+  "theme_color": "#1a237e",
+  "slides": [
+    {
+      "slide_number": 1,
+      "type": "title",
+      "heading": "How Your Circadian Clock Controls Everything",
+      "body": "The hidden 24-hour rhythm inside every cell of your body — and why disrupting it can be devastating"
+    },
+    {
+      "slide_number": 2,
+      "type": "content",
+      "heading": "What Is a Circadian Clock?",
+      "body": "Every cell in your body contains molecular clockwork — a feedback loop of proteins that cycles every ~24 hours. This internal timer evolved over billions of years to synchronize life with the rotation of the Earth. It governs when you sleep, when hormones peak, and even when your heart is most vulnerable."
+    },
+    {
+      "slide_number": 3,
+      "type": "content",
+      "heading": "The Master Pacemaker: SCN",
+      "body": "The suprachiasmatic nucleus (SCN) — a tiny cluster of ~20,000 neurons in the brain's hypothalamus — acts as the master clock. It receives direct light signals from the eyes via specialized cells called ipRGCs. The SCN then coordinates all peripheral clocks throughout the body in a hierarchical timing system."
+    },
+    {
+      "slide_number": 4,
+      "type": "content",
+      "heading": "The Molecular Gears Inside",
+      "body": "The clock mechanism is built from interlocking protein loops: CLOCK and BMAL1 activate genes, which produce PER and CRY proteins that gradually accumulate, then shut down their own production — completing a ~24-hour cycle. This Nobel Prize-winning (2017) machinery runs in nearly every cell of your body."
+    },
+    {
+      "slide_number": 5,
+      "type": "content",
+      "heading": "Light: The Most Powerful Reset Signal",
+      "body": "Blue-wavelength light (~480 nm) suppresses melatonin production and resets the SCN. Evening screen exposure delays the clock by up to 3 hours, pushing sleep onset later. Morning sunlight is the single most powerful tool to anchor your rhythm — just 10 minutes outdoors at dawn makes a measurable difference."
+    },
+    {
+      "slide_number": 6,
+      "type": "content",
+      "heading": "How It Controls Your Health",
+      "body": "Blood pressure, immune activity, DNA repair, cell division, and drug metabolism all follow circadian rhythms. Chemotherapy given at the wrong time of day is 50% less effective and far more toxic. Heart attacks peak at 9 AM because blood pressure and clotting factors surge at dawn — a direct circadian effect."
+    },
+    {
+      "slide_number": 7,
+      "type": "content",
+      "heading": "Chronotypes: Why You're a Lark or Owl",
+      "body": "Genetics shapes your natural phase — about 30% of people are morning types, 30% evening types, 40% in between. Dozens of clock-gene variants determine your chronotype. Forcing night owls to work early shifts causes chronic circadian misalignment — a state linked to obesity, depression, and metabolic disease."
+    },
+    {
+      "slide_number": 8,
+      "type": "content",
+      "heading": "Shift Work and Social Jetlag",
+      "body": "About 20% of workers in industrialized countries work rotating or night shifts, perpetually misaligning their clocks. 'Social jetlag' — the gap between biological and social sleep times — affects 70% of people. Even 1 hour of daily misalignment raises cardiovascular disease risk by 11% and type 2 diabetes risk significantly."
+    },
+    {
+      "slide_number": 9,
+      "type": "content",
+      "heading": "Time-Restricted Eating: Syncing Food to Your Clock",
+      "body": "When you eat matters as much as what you eat. Consuming most calories within a 8–10 hour daytime window aligns food intake with peak metabolic activity. Studies show time-restricted eating improves insulin sensitivity, blood pressure, and sleep quality — without changing total calories — purely by restoring circadian alignment."
+    },
+    {
+      "slide_number": 10,
+      "type": "closing",
+      "heading": "Live in Sync with Your Clock",
+      "body": "Your circadian rhythm isn't just about sleep — it's a master regulator of health, metabolism, and longevity. Get morning light, eat during daylight hours, and dim screens at night. Working with your biology, not against it, may be the most powerful health intervention available to everyone."
+    }
+  ]
+}
