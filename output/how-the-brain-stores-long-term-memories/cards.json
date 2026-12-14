@@ -1,0 +1,66 @@
+{
+  "title": "How the Brain Stores Long-Term Memories",
+  "theme_color": "#3A5FA0",
+  "slides": [
+    {
+      "slide_number": 1,
+      "type": "title",
+      "heading": "How the Brain Stores Long-Term Memories",
+      "body": "From fleeting moments to lifetime memories — the neuroscience behind how experiences become permanent"
+    },
+    {
+      "slide_number": 2,
+      "type": "content",
+      "heading": "Memory Is Not a Recording",
+      "body": "Unlike a camera, your brain doesn't store memories as exact replays. Each time you recall something, your brain actively reconstructs it — blending facts, emotions, and expectations into what feels like a vivid memory."
+    },
+    {
+      "slide_number": 3,
+      "type": "content",
+      "heading": "The Hippocampus: Your Brain's Librarian",
+      "body": "The hippocampus, a seahorse-shaped structure deep in the brain, is the first stop for new memories. It acts as an index, linking together separate pieces of information — sights, sounds, feelings — into a single cohesive memory."
+    },
+    {
+      "slide_number": 4,
+      "type": "content",
+      "heading": "Synaptic Plasticity: Wiring the Memory In",
+      "body": "Memories form when neurons repeatedly fire together, strengthening the connections (synapses) between them. This process — called Long-Term Potentiation (LTP) — physically rewires your brain. 'Neurons that fire together, wire together.'"
+    },
+    {
+      "slide_number": 5,
+      "type": "content",
+      "heading": "Memory Consolidation Happens While You Sleep",
+      "body": "During deep sleep, the hippocampus replays the day's experiences and slowly transfers them to the cerebral cortex for long-term storage. This is why sleep deprivation dramatically impairs learning and memory retention."
+    },
+    {
+      "slide_number": 6,
+      "type": "content",
+      "heading": "Emotion Supercharges Memory",
+      "body": "The amygdala, your brain's emotional center, sits right next to the hippocampus. Strong emotions — fear, joy, surprise — trigger the release of stress hormones that tell the hippocampus 'this is important, store it well.' That's why you remember your first day of school but not last Tuesday's lunch."
+    },
+    {
+      "slide_number": 7,
+      "type": "content",
+      "heading": "Two Types: Explicit and Implicit",
+      "body": "Explicit memories are facts and episodes you can consciously recall (knowing Paris is in France, remembering a birthday). Implicit memories are skills and habits stored unconsciously — like riding a bike. These two systems use different brain circuits."
+    },
+    {
+      "slide_number": 8,
+      "type": "content",
+      "heading": "Why Memories Fade — and How to Fight It",
+      "body": "Without retrieval, neural pathways weaken and memories fade. Spaced repetition — revisiting information at growing intervals — strengthens synaptic connections each time. This is the science behind flashcard apps and effective studying."
+    },
+    {
+      "slide_number": 9,
+      "type": "content",
+      "heading": "Memory Loss: When the System Breaks",
+      "body": "Alzheimer's disease attacks the hippocampus first, explaining why recent memories vanish before older ones. Stress and sleep deprivation shrink the hippocampus over time. Neuroplasticity research shows the brain can partly recover with the right interventions."
+    },
+    {
+      "slide_number": 10,
+      "type": "closing",
+      "heading": "Your Brain Is Rewriting History Right Now",
+      "body": "Every memory you hold is a living, changing structure — not a static archive. Sleep well, embrace emotion, and practice recall to keep your memories sharp and your learning strong."
+    }
+  ]
+}
