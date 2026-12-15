@@ -1,0 +1,66 @@
+{
+  "title": "Brain-Computer Interfaces: Reading Minds in 2026",
+  "theme_color": "#3A0CA3",
+  "slides": [
+    {
+      "slide_number": 1,
+      "type": "title",
+      "heading": "Brain-Computer Interfaces",
+      "body": "How technology is learning to read — and speak — the language of the human brain"
+    },
+    {
+      "slide_number": 2,
+      "type": "content",
+      "heading": "What Is a BCI?",
+      "body": "A Brain-Computer Interface (BCI) is a direct communication link between the brain and an external device. It detects electrical signals from neurons and translates them into commands a computer can understand — no muscles required."
+    },
+    {
+      "slide_number": 3,
+      "type": "content",
+      "heading": "Two Approaches: Invasive vs. Non-Invasive",
+      "body": "Invasive BCIs, like Neuralink's implanted electrodes, sit inside the skull for precise signals. Non-invasive BCIs use EEG headsets worn on the outside — safer, but noisier. Each trade-off matters depending on the use case."
+    },
+    {
+      "slide_number": 4,
+      "type": "content",
+      "heading": "Restoring Movement to Paralyzed Patients",
+      "body": "BCIs have helped paralyzed patients control robotic arms, type messages, and even restore walking by bypassing damaged spinal connections. Clinical trials in 2024–2026 have shown remarkable results, letting patients move limbs again with thought alone."
+    },
+    {
+      "slide_number": 5,
+      "type": "content",
+      "heading": "The Speech Decoding Breakthrough",
+      "body": "Researchers can now decode attempted speech from brain signals in real time. For people who cannot speak due to ALS or stroke, BCI systems reconstruct words at near-conversational speed — a life-changing shift in assistive technology."
+    },
+    {
+      "slide_number": 6,
+      "type": "content",
+      "heading": "AI Is the Secret Ingredient",
+      "body": "Raw brain signals are messy and highly personal. Machine learning models — especially deep neural networks — are trained on each user's unique patterns to translate intention into action. Without AI, modern BCIs simply wouldn't work."
+    },
+    {
+      "slide_number": 7,
+      "type": "content",
+      "heading": "Consumer BCIs: Gaming and Focus",
+      "body": "Beyond medicine, companies like Neurosity and Muse sell EEG headsets for focus tracking, meditation, and even hands-free game controls. The consumer market for non-invasive BCIs is now worth over $2 billion and growing fast."
+    },
+    {
+      "slide_number": 8,
+      "type": "content",
+      "heading": "The Big Ethical Questions",
+      "body": "Who owns your brain data? Can employers demand focus metrics? Could BCIs be hacked or used for surveillance? As the technology matures, regulators and ethicists are racing to establish guardrails before widespread adoption."
+    },
+    {
+      "slide_number": 9,
+      "type": "content",
+      "heading": "What's Coming Next",
+      "body": "Fully wireless, minimally invasive chips are in development. Bidirectional BCIs — that can both read and write signals — may let us enhance memory or treat depression with precision. The next decade will define how far we go."
+    },
+    {
+      "slide_number": 10,
+      "type": "closing",
+      "heading": "The Mind-Machine Frontier",
+      "body": "BCIs are no longer science fiction. They're giving voice to the voiceless, movement to the still, and opening questions we've never had to answer before. The future of human potential is being wired — one neuron at a time."
+    }
+  ]
+}
