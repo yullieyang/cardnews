@@ -1,0 +1,13 @@
+{
+  "topic": "How Nuclear Fusion Energy Finally Became Real",
+  "timestamp": "2026-12-16T13:14:44.367Z",
+  "provider": "none (rendered from an existing JSON file, no Claude call)",
+  "model": null,
+  "slide_count": 10,
+  "dimensions": "1080x1080",
+  "generation_status": "skipped",
+  "rendering_status": "ok",
+  "retries": 0,
+  "runtime_ms": 1675,
+  "source_json": "/home/user/cardnews/output/how-nuclear-fusion-energy-finally-became-real/cards.json"
+}

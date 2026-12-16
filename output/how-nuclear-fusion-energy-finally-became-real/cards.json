@@ -1,0 +1,66 @@
+{
+  "title": "How Nuclear Fusion Energy Finally Became Real",
+  "theme_color": "#E84C3D",
+  "slides": [
+    {
+      "slide_number": 1,
+      "type": "title",
+      "heading": "Nuclear Fusion: The Energy of Stars",
+      "body": "How humanity finally unlocked the power source that lights the sun — and what it means for our future"
+    },
+    {
+      "slide_number": 2,
+      "type": "content",
+      "heading": "What Is Nuclear Fusion?",
+      "body": "Fusion is the process of combining light atomic nuclei — typically hydrogen isotopes — to form heavier ones, releasing enormous amounts of energy. Unlike fission, which splits atoms, fusion is the same reaction that powers the sun and all stars."
+    },
+    {
+      "slide_number": 3,
+      "type": "content",
+      "heading": "The 70-Year Quest",
+      "body": "Scientists have pursued fusion since the 1950s, famously joked to be '30 years away' at any given time. The challenge: plasma must reach 100 million°C — hotter than the sun's core — and be contained long enough to sustain a reaction."
+    },
+    {
+      "slide_number": 4,
+      "type": "content",
+      "heading": "The Ignition Breakthrough",
+      "body": "In December 2022, the U.S. National Ignition Facility achieved fusion ignition for the first time — producing more energy from fusion than the laser energy delivered to the target. It was a historic 'net energy gain' milestone that validated decades of science."
+    },
+    {
+      "slide_number": 5,
+      "type": "content",
+      "heading": "ITER: The World's Biggest Experiment",
+      "body": "ITER, a multinational fusion reactor under construction in France, is designed to produce 500 megawatts of fusion power from just 50 MW of input. It represents a 35-nation collaboration and will demonstrate that sustained fusion is scientifically and technically feasible."
+    },
+    {
+      "slide_number": 6,
+      "type": "content",
+      "heading": "Private Companies Enter the Race",
+      "body": "Startups like Commonwealth Fusion Systems, TAE Technologies, and Helion Energy have raised billions, using high-temperature superconducting magnets and novel reactor designs to target commercial fusion far sooner than government timelines once predicted."
+    },
+    {
+      "slide_number": 7,
+      "type": "content",
+      "heading": "Why Fusion Changes Everything",
+      "body": "Fusion fuel — deuterium from seawater and lithium — is effectively limitless. Fusion produces no carbon emissions, generates no long-lived radioactive waste, and cannot melt down. A fusion plant the size of a city block could power a city of millions."
+    },
+    {
+      "slide_number": 8,
+      "type": "content",
+      "heading": "The Remaining Engineering Challenges",
+      "body": "Turning scientific success into a power plant requires solving materials that survive neutron bombardment, tritium breeding cycles, plasma exhaust management, and building at a cost competitive with solar and wind. These are hard but solvable engineering problems."
+    },
+    {
+      "slide_number": 9,
+      "type": "content",
+      "heading": "A Realistic Timeline",
+      "body": "Most experts now project first commercial fusion electricity in the 2030s to 2040s. With breakthroughs in superconducting magnets and AI-assisted plasma control, the timeline has compressed dramatically — fusion is no longer a distant dream."
+    },
+    {
+      "slide_number": 10,
+      "type": "closing",
+      "heading": "The Age of Fusion Is Coming",
+      "body": "From a 70-year dream to ignition, from ITER to private ventures racing to market — fusion energy's arrival is a matter of when, not if. The star power of the cosmos may soon light our homes."
+    }
+  ]
+}
