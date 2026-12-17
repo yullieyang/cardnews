@@ -1,66 +1,66 @@
 {
   "title": "The Science of Sleep Cycles",
-  "theme_color": "#3A5F8A",
+  "theme_color": "#3a5fc8",
   "slides": [
     {
       "slide_number": 1,
       "type": "title",
       "heading": "The Science of Sleep Cycles",
-      "body": "Why you dream, what happens while you sleep, and how to wake up actually refreshed"
+      "body": "Why you wake up feeling groggy — and how to fix it"
     },
     {
       "slide_number": 2,
       "type": "content",
-      "heading": "Sleep Isn't One State",
-      "body": "Sleep cycles through distinct stages every ~90 minutes. A full night contains 4–6 complete cycles, each serving different biological purposes for your brain and body."
+      "heading": "Sleep Is Not One Long Rest",
+      "body": "Sleep is divided into repeated 90-minute cycles, each containing distinct stages. Over a full 8-hour night, you complete about 5 cycles. Missing even one full cycle can leave you feeling less refreshed."
     },
     {
       "slide_number": 3,
       "type": "content",
-      "heading": "NREM: The Repair Phase",
-      "body": "Non-REM sleep has three stages. Stage 3 (deep sleep) is when your body releases growth hormone, repairs tissue, and consolidates memories. This stage dominates early in the night."
+      "heading": "The 4 Stages of a Sleep Cycle",
+      "body": "Each cycle moves through N1 (light sleep), N2 (true sleep), N3 (deep/slow-wave sleep), and REM (dream sleep). These stages serve different recovery functions — skipping any one of them has measurable effects on health."
     },
     {
       "slide_number": 4,
       "type": "content",
-      "heading": "REM: Where Dreams Live",
-      "body": "Rapid Eye Movement sleep is when vivid dreaming occurs. Your brain is nearly as active as when awake, but your body is temporarily paralyzed — a protection so you don't act out your dreams."
+      "heading": "Deep Sleep: The Body Repair Phase",
+      "body": "N3 deep sleep dominates your first few cycles of the night. During this phase, growth hormone is released, tissues repair, and the immune system strengthens. It's hardest to wake from — and most missed when you cut sleep short."
     },
     {
       "slide_number": 5,
       "type": "content",
-      "heading": "Dreams Serve a Purpose",
-      "body": "REM sleep helps process emotions and consolidate complex memories. Studies show people deprived of REM sleep struggle with emotional regulation, creativity, and problem-solving the next day."
+      "heading": "REM Sleep: The Brain's Filing System",
+      "body": "REM sleep grows longer in later cycles, peaking in the early morning hours. It consolidates memories, processes emotions, and fuels creativity. Cutting sleep by just 90 minutes strips away a full REM cycle."
     },
     {
       "slide_number": 6,
       "type": "content",
-      "heading": "Timing Changes Through the Night",
-      "body": "Deep NREM sleep is concentrated in the first half of the night; REM sleep lengthens in the second half. Cutting sleep short by even an hour disproportionately reduces your REM time."
+      "heading": "What Is 'Sleep Inertia'?",
+      "body": "That groggy, disoriented feeling when you wake up is called sleep inertia. It occurs when you're jolted out of deep N3 sleep. Blood flow to the prefrontal cortex is slow to resume, impairing judgment and reaction time for up to 30 minutes."
     },
     {
       "slide_number": 7,
       "type": "content",
-      "heading": "Sleep Debt Is Real",
-      "body": "You can't fully \"catch up\" on lost sleep. Chronic short sleep accumulates cognitive deficits that persist even after recovery nights. Consistency matters more than occasional long sleep-ins."
+      "heading": "Why Timing Your Alarm Matters",
+      "body": "Waking up at the end of a 90-minute cycle — when sleep is naturally lightest — dramatically reduces grogginess. Sleep cycle calculators use your bedtime to suggest ideal wake times. Even a 15-minute shift can make a huge difference."
     },
     {
       "slide_number": 8,
       "type": "content",
-      "heading": "Light Is the Master Clock",
-      "body": "Your circadian rhythm is set by light exposure. Morning sunlight suppresses melatonin and anchors your sleep timing. Blue-light screens at night delay your clock, pushing sleep later."
+      "heading": "Circadian Rhythm: Your Internal Clock",
+      "body": "Your body's circadian rhythm runs on a roughly 24-hour cycle driven by light exposure. It controls when you feel sleepy or alert, body temperature, and hormone release. Misaligning it — through night shifts or jet lag — disrupts every sleep stage."
     },
     {
       "slide_number": 9,
       "type": "content",
-      "heading": "Practical Tips That Actually Work",
-      "body": "Keep a fixed wake time daily. Avoid caffeine after 2 PM. Keep your bedroom cool (65–68°F / 18–20°C). Brief naps (20 min) boost alertness; long naps cause grogginess from deep sleep entry."
+      "heading": "Tips for Better Sleep Quality",
+      "body": "Keep a consistent sleep schedule, even on weekends. Avoid screens 1 hour before bed — blue light suppresses melatonin. Keep your bedroom cool (around 18°C/65°F). These habits help your body enter deep sleep faster and stay there longer."
     },
     {
       "slide_number": 10,
       "type": "closing",
-      "heading": "Sleep Is Your Superpower",
-      "body": "Quality sleep sharpens memory, boosts immunity, and regulates mood. Protect your sleep cycles and your waking hours will take care of themselves."
+      "heading": "Sleep Smarter, Not Just Longer",
+      "body": "Quality sleep isn't just about hours — it's about cycles. Respect your sleep architecture and wake at the right phase. Your brain and body will thank you every morning."
     }
   ]
 }
