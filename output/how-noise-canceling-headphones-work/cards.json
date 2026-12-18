@@ -1,0 +1,16 @@
+{
+  "title": "How Noise-Canceling Headphones Work",
+  "theme_color": "#3B6FD9",
+  "slides": [
+    {"slide_number": 1, "type": "title", "heading": "How Noise-Canceling Headphones Work", "body": "The clever physics of fighting sound with sound"},
+    {"slide_number": 2, "type": "content", "heading": "Sound Is a Wave", "body": "Sound travels as waves of alternating high and low air pressure. Your eardrum turns those pressure changes into the sounds you hear."},
+    {"slide_number": 3, "type": "content", "heading": "Meet Destructive Interference", "body": "When a wave meets its mirror image, peaks line up with troughs. The two cancel out, leaving near silence."},
+    {"slide_number": 4, "type": "content", "heading": "Tiny Microphones Listen", "body": "Small microphones on the earcups constantly sample the noise around you. They capture engine hum, air conditioning and traffic in real time."},
+    {"slide_number": 5, "type": "content", "heading": "A Chip Flips the Wave", "body": "A digital signal processor inverts the captured wave, creating an exact opposite. It does this in a fraction of a millisecond."},
+    {"slide_number": 6, "type": "content", "heading": "The Speaker Plays Anti-Noise", "body": "The inverted signal plays through the headphone driver. It meets the real noise at your ear and cancels it."},
+    {"slide_number": 7, "type": "content", "heading": "Feedforward vs. Feedback", "body": "Outside microphones catch noise before it reaches you. Inside microphones check what is left and fine-tune the result."},
+    {"slide_number": 8, "type": "content", "heading": "Why Steady Sounds Work Best", "body": "Predictable drones like jet engines are easy to cancel. Sudden sounds such as voices or clapping change too fast."},
+    {"slide_number": 9, "type": "content", "heading": "Passive Isolation Helps Too", "body": "Padded ear cushions physically block high-pitched sound. Active cancellation handles low rumbles, so the two work as a team."},
+    {"slide_number": 10, "type": "closing", "heading": "Silence, Engineered", "body": "Noise cancelling is physics plus fast electronics. Next time you board a flight, listen for the quiet it creates."}
+  ]
+}
