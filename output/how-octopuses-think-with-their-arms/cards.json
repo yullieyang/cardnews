@@ -1,0 +1,16 @@
+{
+  "title": "How Octopuses Think With Their Arms",
+  "theme_color": "#0e7c9b",
+  "slides": [
+    {"slide_number": 1, "type": "title", "heading": "How Octopuses Think With Their Arms", "body": "Inside the strangest nervous system on Earth"},
+    {"slide_number": 2, "type": "content", "heading": "A Brain Spread Across the Body", "body": "An octopus has about 500 million neurons. Roughly two-thirds sit in its arms, not in its central brain."},
+    {"slide_number": 3, "type": "content", "heading": "Eight Arms, Eight Mini-Minds", "body": "Each arm holds a cluster of neurons that can process touch and taste on its own. An arm can react before the brain weighs in."},
+    {"slide_number": 4, "type": "content", "heading": "Arms That Act Alone", "body": "Even a severed arm can grab and pull food toward where the mouth would be. Its local circuits keep running for a while."},
+    {"slide_number": 5, "type": "content", "heading": "Tasting by Touch", "body": "Thousands of suckers carry chemical and touch sensors. An octopus can taste what it touches, even inside a crevice it cannot see."},
+    {"slide_number": 6, "type": "content", "heading": "No Bones, Endless Moves", "body": "Soft arms can bend at any point, so the control problem is huge. Distributing it across the arms makes it manageable."},
+    {"slide_number": 7, "type": "content", "heading": "Arms Rarely Tangle", "body": "A chemical signal in the skin stops arms from grabbing each other. This lets the animal ignore its own limbs."},
+    {"slide_number": 8, "type": "content", "heading": "Smart Problem Solvers", "body": "Octopuses open jars, escape tanks, and use coconut shells as portable shelters. Learning appears to link brain and arms."},
+    {"slide_number": 9, "type": "content", "heading": "Lessons for Robotics", "body": "Engineers build soft robot arms inspired by octopuses. Letting each limb handle local decisions can make machines faster and more adaptable."},
+    {"slide_number": 10, "type": "closing", "heading": "Intelligence, Reimagined", "body": "Octopus minds evolved separately from ours. They show that thinking can take a very different shape."}
+  ]
+}
