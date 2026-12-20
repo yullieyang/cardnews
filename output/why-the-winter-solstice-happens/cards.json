@@ -1,0 +1,16 @@
+{
+  "title": "Why the Winter Solstice Happens",
+  "theme_color": "#3b5bdb",
+  "slides": [
+    {"slide_number": 1, "type": "title", "heading": "Why the Winter Solstice Happens", "body": "The science behind the shortest day of the year"},
+    {"slide_number": 2, "type": "content", "heading": "It's All About Tilt", "body": "Earth's axis is tilted about 23.4 degrees. This tilt, not distance from the Sun, creates our seasons."},
+    {"slide_number": 3, "type": "content", "heading": "Not Closer, Not Farther", "body": "Earth is actually closest to the Sun in early January. Winter in the north happens while we are near our closest point."},
+    {"slide_number": 4, "type": "content", "heading": "The Sun's Lowest Arc", "body": "Around December 21, the Northern Hemisphere leans farthest from the Sun. Sunlight arrives at a low angle and is spread thinner."},
+    {"slide_number": 5, "type": "content", "heading": "A Moment, Not a Day", "body": "The solstice is an exact instant when the Sun reaches its southernmost point in the sky. The 'day' is just the date that moment falls on."},
+    {"slide_number": 6, "type": "content", "heading": "Shortest Day, Longest Night", "body": "In mid-northern latitudes, daylight lasts only about 9 hours. Above the Arctic Circle, the Sun never rises at all."},
+    {"slide_number": 7, "type": "content", "heading": "Winter Is Summer Down Under", "body": "The Southern Hemisphere tilts toward the Sun at the same moment. Australia and Chile celebrate their longest day."},
+    {"slide_number": 8, "type": "content", "heading": "Coldest Days Come Later", "body": "Oceans and land keep releasing stored heat for weeks. This seasonal lag is why January is often colder than December."},
+    {"slide_number": 9, "type": "content", "heading": "Ancient Sun Watchers", "body": "Stonehenge and Newgrange align with solstice sunlight. Festivals like Yule and Dongzhi still mark the Sun's return."},
+    {"slide_number": 10, "type": "closing", "heading": "The Light Returns", "body": "After the solstice, days grow longer again. Step outside and notice the Sun's low arc today."}
+  ]
+}
