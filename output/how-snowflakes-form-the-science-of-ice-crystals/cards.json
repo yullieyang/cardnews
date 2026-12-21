@@ -1,0 +1,16 @@
+{
+  "title": "How Snowflakes Form: The Science of Ice Crystals",
+  "theme_color": "#3A7BD5",
+  "slides": [
+    {"slide_number": 1, "type": "title", "heading": "How Snowflakes Form", "body": "The hidden science behind every frozen crystal falling from the sky"},
+    {"slide_number": 2, "type": "content", "heading": "It Starts With a Speck", "body": "Every snowflake begins as water vapor freezing onto a tiny particle of dust or pollen high in a cloud. This seed is called a nucleus."},
+    {"slide_number": 3, "type": "content", "heading": "Why Six Sides?", "body": "Water molecules lock into a hexagonal lattice as they freeze. That molecular geometry is why snow crystals almost always have six-fold symmetry."},
+    {"slide_number": 4, "type": "content", "heading": "Vapor to Ice Directly", "body": "Crystals grow by deposition, where vapor turns straight into ice without becoming liquid first. Cold, humid air feeds the growth."},
+    {"slide_number": 5, "type": "content", "heading": "Temperature Sets the Shape", "body": "Around -2°C you get thin plates, near -5°C needles, and near -15°C the classic branching stars. Each range favors a different habit."},
+    {"slide_number": 6, "type": "content", "heading": "Humidity Adds the Detail", "body": "More moisture means faster growth and more intricate branches. Drier air produces simpler, smoother shapes."},
+    {"slide_number": 7, "type": "content", "heading": "Why No Two Are Alike", "body": "Each crystal drifts along its own path through changing temperature and humidity. Its final shape records that unique journey."},
+    {"slide_number": 8, "type": "content", "heading": "Why Snow Looks White", "body": "Ice is clear, but the many tiny facets scatter all visible light equally. Our eyes see that mix as white."},
+    {"slide_number": 9, "type": "content", "heading": "Flakes Are Clumps", "body": "Most falling snowflakes are clusters of many crystals stuck together. Near freezing, a flake can grow to several centimeters wide."},
+    {"slide_number": 10, "type": "closing", "heading": "A Tiny Weather Diary", "body": "Next time it snows, look closely at one flake. You are reading the story of the air it fell through."}
+  ]
+}
