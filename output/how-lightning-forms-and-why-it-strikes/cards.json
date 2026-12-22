@@ -1,0 +1,16 @@
+{
+  "title": "How Lightning Forms and Why It Strikes",
+  "theme_color": "#5B4BDB",
+  "slides": [
+    {"slide_number": 1, "type": "title", "heading": "How Lightning Forms", "body": "Inside the 300-million-volt spark that strikes Earth about 8 million times a day."},
+    {"slide_number": 2, "type": "content", "heading": "It Starts in the Storm Cloud", "body": "Towering cumulonimbus clouds churn with updrafts of warm, moist air. Water droplets, ice crystals, and soft hail called graupel collide constantly inside."},
+    {"slide_number": 3, "type": "content", "heading": "Collisions Separate Charge", "body": "When graupel and ice crystals collide, electrons transfer between them. Lighter crystals gain positive charge, while heavier graupel turns negative."},
+    {"slide_number": 4, "type": "content", "heading": "The Cloud Becomes a Battery", "body": "Updrafts carry light positive crystals to the top and gravity pulls negative graupel to the base. The cloud becomes a giant, charged battery."},
+    {"slide_number": 5, "type": "content", "heading": "The Ground Answers Back", "body": "The negative cloud base repels electrons below it. The ground beneath the storm turns positive, building a huge electric field."},
+    {"slide_number": 6, "type": "content", "heading": "Air Breaks Down", "body": "Air is normally an insulator. Once the field becomes strong enough, air molecules ionize and form a conductive channel."},
+    {"slide_number": 7, "type": "content", "heading": "The Stepped Leader", "body": "A faint, branching channel of charge zigzags downward in steps about 50 meters long. It pauses between steps, hunting for the easiest path."},
+    {"slide_number": 8, "type": "content", "heading": "The Return Stroke", "body": "When the leader nears the ground, a streamer rises to meet it. The circuit closes and a bright surge races upward at about one-third the speed of light."},
+    {"slide_number": 9, "type": "content", "heading": "Why Thunder Rumbles", "body": "The bolt heats air to around 30,000 °C, hotter than the sun's surface. The air expands explosively, creating a shock wave we hear as thunder."},
+    {"slide_number": 10, "type": "closing", "heading": "Stay Safe, Stay Curious", "body": "When thunder roars, go indoors. Wait 30 minutes after the last rumble before heading back out."}
+  ]
+}
