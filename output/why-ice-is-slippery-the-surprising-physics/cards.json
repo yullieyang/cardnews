@@ -1,0 +1,16 @@
+{
+  "title": "Why Ice Is Slippery: The Surprising Physics",
+  "theme_color": "#2a9df4",
+  "slides": [
+    {"slide_number": 1, "type": "title", "heading": "Why Is Ice Slippery?", "body": "A winter mystery that physicists have debated for over 150 years"},
+    {"slide_number": 2, "type": "content", "heading": "The Classic Answer", "body": "For decades, textbooks said pressure melts ice under your shoe, creating a thin film of water you slide on."},
+    {"slide_number": 3, "type": "content", "heading": "Why Pressure Falls Short", "body": "Pressure lowers ice's melting point by only about 0.01°C per atmosphere. A person standing on skates can't explain sliding at -20°C."},
+    {"slide_number": 4, "type": "content", "heading": "Friction Heat Helps", "body": "Rubbing generates heat that can melt a thin layer. But ice is slippery even for a gentle, slow touch, so friction isn't the whole story."},
+    {"slide_number": 5, "type": "content", "heading": "Ice Has a Skin", "body": "Molecules at the surface have fewer neighbors holding them in place. They vibrate freely, forming a disordered, water-like layer."},
+    {"slide_number": 6, "type": "content", "heading": "Faraday's Early Insight", "body": "In 1850, Michael Faraday suggested that ice carries a liquid-like film on its surface, even well below freezing."},
+    {"slide_number": 7, "type": "content", "heading": "Temperature Matters", "body": "The surface layer thickens as ice nears 0°C. In very cold conditions, below about -30°C, ice becomes much grippier."},
+    {"slide_number": 8, "type": "content", "heading": "A 2018 Twist", "body": "Simulations suggested that molecular dipoles, tiny charge imbalances, get disrupted by a sliding object, making the surface slick."},
+    {"slide_number": 9, "type": "content", "heading": "Real-World Payoffs", "body": "Understanding ice friction improves winter tires, skate blade design, de-icing methods, and even how glaciers flow."},
+    {"slide_number": 10, "type": "closing", "heading": "Still Slippery Science", "body": "No single cause explains it all. Next time you slip, thank a combination of pressure, friction, and a wobbly molecular skin."}
+  ]
+}
