@@ -1,0 +1,16 @@
+{
+  "title": "How NORAD Tracks Santa Every Christmas Eve",
+  "theme_color": "#C62839",
+  "slides": [
+    {"slide_number": 1, "type": "title", "heading": "How NORAD Tracks Santa", "body": "The story of a misdialed phone call that became a 70-year holiday tradition"},
+    {"slide_number": 2, "type": "content", "heading": "It Started With a Typo", "body": "In 1955, a Sears newspaper ad invited kids to call Santa. The phone number was misprinted, and calls rang through to a military command center in Colorado Springs."},
+    {"slide_number": 3, "type": "content", "heading": "The Colonel Who Said Yes", "body": "Colonel Harry Shoup answered the first call from a child. Instead of hanging up, he played along and had his staff give Santa's location updates."},
+    {"slide_number": 4, "type": "content", "heading": "From CONAD to NORAD", "body": "When NORAD was created in 1958 as a joint U.S.-Canadian command, it inherited the tradition. Tracking Santa became an annual Christmas Eve mission."},
+    {"slide_number": 5, "type": "content", "heading": "A Real Defense Network", "body": "NORAD's actual job is watching North American airspace for threats. Santa tracking borrows the same radar and satellite network that guards the continent."},
+    {"slide_number": 6, "type": "content", "heading": "Radar, Satellites, Jets", "body": "The story says radar picks up Santa's sleigh at the North Pole, satellites spot Rudolph's glowing nose by infrared, and fighter jets escort him over North America."},
+    {"slide_number": 7, "type": "content", "heading": "Volunteers on the Phones", "body": "Each year, volunteers staff a call center to answer questions from children around the world. They field calls in many languages, all night long."},
+    {"slide_number": 8, "type": "content", "heading": "Going Digital", "body": "Today families can follow Santa online, through apps, and on social media. The tracker shows his journey as he crosses time zones around the globe."},
+    {"slide_number": 9, "type": "content", "heading": "Why It Endures", "body": "The tradition shows how a small act of kindness can grow. A single decision to play along turned into a gift shared by millions of families."},
+    {"slide_number": 10, "type": "closing", "heading": "Look to the Sky Tonight", "body": "Never underestimate a kind answer. Tonight, check the tracker, leave out the cookies, and enjoy the magic."}
+  ]
+}
