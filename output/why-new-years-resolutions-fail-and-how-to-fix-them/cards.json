@@ -1,0 +1,16 @@
+{
+  "title": "Why New Year's Resolutions Fail",
+  "theme_color": "#2E7D6B",
+  "slides": [
+    {"slide_number": 1, "type": "title", "heading": "Why New Year's Resolutions Fail", "body": "The behavioral science of sticking with change — and how to fix it"},
+    {"slide_number": 2, "type": "content", "heading": "The January Cliff", "body": "Studies of resolution-makers suggest most people abandon their goals within weeks. Many gym sign-ups fade by February."},
+    {"slide_number": 3, "type": "content", "heading": "Goals Are Too Vague", "body": "\"Get healthy\" gives your brain nothing to act on. Specific goals like \"walk 20 minutes after lunch\" are far easier to follow."},
+    {"slide_number": 4, "type": "content", "heading": "Motivation Fades", "body": "The excitement of a fresh start is temporary. Plans that depend on willpower alone break down when life gets busy."},
+    {"slide_number": 5, "type": "content", "heading": "The Fresh Start Effect", "body": "Dates like New Year's feel like a clean slate, which boosts ambition. But big ambition without a plan often leads to burnout."},
+    {"slide_number": 6, "type": "content", "heading": "Start Tiny", "body": "Shrink the habit until it feels almost too easy, like one push-up or one page. Small wins build momentum and identity."},
+    {"slide_number": 7, "type": "content", "heading": "Anchor to an Existing Habit", "body": "Attach the new behavior to something you already do. \"After I pour coffee, I will stretch for one minute.\""},
+    {"slide_number": 8, "type": "content", "heading": "Plan for Failure", "body": "Everyone misses a day. Decide in advance what you will do after a slip, and never skip twice in a row."},
+    {"slide_number": 9, "type": "content", "heading": "Track Your Progress", "body": "A simple checkmark calendar makes progress visible. Seeing a streak grow is surprisingly motivating."},
+    {"slide_number": 10, "type": "closing", "heading": "Make It Small, Make It Stick", "body": "Pick one tiny habit, tie it to your routine, and start today. Lasting change is built, not willed."}
+  ]
+}
