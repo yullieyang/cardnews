@@ -1,0 +1,16 @@
+{
+  "title": "The Science of Fireworks: Colors and Chemistry",
+  "theme_color": "#E4572E",
+  "slides": [
+    {"slide_number": 1, "type": "title", "heading": "The Science of Fireworks", "body": "How chemistry paints the New Year's Eve sky"},
+    {"slide_number": 2, "type": "content", "heading": "A Shell Full of Engineering", "body": "A firework shell packs a lifting charge, a time-delay fuse, a bursting charge, and dozens of tiny pellets called stars. Each part fires in a precise sequence."},
+    {"slide_number": 3, "type": "content", "heading": "Black Powder Does the Lifting", "body": "A mix of charcoal, sulfur, and potassium nitrate launches the shell from a mortar tube. The same ancient recipe has driven fireworks for over a thousand years."},
+    {"slide_number": 4, "type": "content", "heading": "Color Comes From Heated Metals", "body": "Metal salts in each star get so hot their electrons jump to higher energy levels. When the electrons fall back, they release light of a specific color."},
+    {"slide_number": 5, "type": "content", "heading": "Red, Green, and Blue Recipes", "body": "Strontium makes red, barium makes green, and copper makes blue. Sodium gives a strong yellow-orange, and calcium adds deep orange."},
+    {"slide_number": 6, "type": "content", "heading": "Blue Is the Hardest Color", "body": "Copper compounds give the best blue, but only in a narrow temperature range. Too hot and the molecules break apart, and the color washes out to white."},
+    {"slide_number": 7, "type": "content", "heading": "Shape Is Designed Inside", "body": "Stars are packed in a specific pattern around the bursting charge. A ring of stars makes a circle, and a shell with a heart-shaped layout makes a heart."},
+    {"slide_number": 8, "type": "content", "heading": "Sparkle, Crackle, and Boom", "body": "Metal powders like titanium and aluminum create bright white sparks. Bismuth compounds make a crackling effect, and loud booms come from flash powder."},
+    {"slide_number": 9, "type": "content", "heading": "Cleaner, Quieter Fireworks", "body": "Newer designs cut smoke and heavy-metal residue with nitrogen-rich fuels. Drone light shows are also taking over some displays with zero smoke."},
+    {"slide_number": 10, "type": "closing", "heading": "Chemistry in Full Color", "body": "Next time you watch a midnight show, look for the colors. Every shade you see is a different element glowing."}
+  ]
+}
