@@ -1,0 +1,16 @@
+{
+  "title": "How Honeybees Survive the Winter",
+  "theme_color": "#E0900F",
+  "slides": [
+    {"slide_number": 1, "type": "title", "heading": "How Honeybees Survive the Winter", "body": "Inside the hive's warm, living furnace while the world freezes outside"},
+    {"slide_number": 2, "type": "content", "heading": "They Don't Hibernate", "body": "Unlike bears, honeybees stay awake all winter. A colony of 10,000 to 20,000 workers stays active inside the hive, working together to survive until spring."},
+    {"slide_number": 3, "type": "content", "heading": "The Winter Cluster", "body": "When temperatures fall below about 14°C (57°F), bees pack into a tight ball around the queen. The cluster shrinks and grows as the weather changes."},
+    {"slide_number": 4, "type": "content", "heading": "Shivering for Heat", "body": "Bees uncouple their wing muscles from their wings and vibrate them rapidly. This shivering generates heat without any flying."},
+    {"slide_number": 5, "type": "content", "heading": "A Steady 35°C Core", "body": "The cluster's center stays near 35°C (95°F), warm enough to protect the queen. The outer edge can drop to around 10°C (50°F)."},
+    {"slide_number": 6, "type": "content", "heading": "The Rotating Shift", "body": "Bees on the cold outer shell slowly trade places with warmer bees inside. Everyone gets a turn in the warmth, so no one freezes."},
+    {"slide_number": 7, "type": "content", "heading": "Honey Is Fuel", "body": "Shivering burns energy, and honey supplies it. A colony may eat 20 to 30 kilograms of honey over winter, and the cluster slowly moves across the combs to reach it."},
+    {"slide_number": 8, "type": "content", "heading": "Special Winter Bees", "body": "Bees raised in autumn are different. These 'winter bees' carry extra fat and protein reserves and can live for months, not the few weeks of a summer worker."},
+    {"slide_number": 9, "type": "content", "heading": "Spotless Hygiene", "body": "Bees hold waste for weeks and wait for a warm day to take 'cleansing flights'. This keeps the hive clean and helps prevent disease."},
+    {"slide_number": 10, "type": "closing", "heading": "Teamwork Beats the Cold", "body": "No single bee could survive a freezing winter alone. Together, they behave like one warm organism. Spring is their reward."}
+  ]
+}
