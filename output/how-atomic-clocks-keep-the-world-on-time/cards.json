@@ -1,0 +1,16 @@
+{
+  "title": "How Atomic Clocks Keep the World on Time",
+  "theme_color": "#3B5BDB",
+  "slides": [
+    {"slide_number": 1, "type": "title", "heading": "How Atomic Clocks Keep the World on Time", "body": "The invisible timekeepers behind every midnight countdown"},
+    {"slide_number": 2, "type": "content", "heading": "Time Starts With a Beat", "body": "Every clock counts a steady repeating motion. Pendulums swing, quartz crystals vibrate, and atoms oscillate. The steadier the beat, the better the clock."},
+    {"slide_number": 3, "type": "content", "heading": "Atoms Are Perfect Pendulums", "body": "Every cesium-133 atom is identical. When it absorbs microwaves at exactly the right frequency, it flips energy states. That frequency never changes."},
+    {"slide_number": 4, "type": "content", "heading": "The Official Second", "body": "Since 1967, one second has been defined as 9,192,631,770 cycles of cesium radiation. Time is now tied to atoms rather than the spinning Earth."},
+    {"slide_number": 5, "type": "content", "heading": "Locking a Beam to the Beat", "body": "A quartz oscillator is tuned until it excites the most cesium atoms. Feedback keeps it locked on target. The atoms act as a constant reference."},
+    {"slide_number": 6, "type": "content", "heading": "Optical Clocks Tick Faster", "body": "Newer clocks use strontium or ytterbium atoms and visible light. They tick about 100,000 times faster than cesium. That makes them far more precise."},
+    {"slide_number": 7, "type": "content", "heading": "Staggering Precision", "body": "The best optical clocks would lose less than a second over the age of the universe. They can even detect height differences of a centimeter through gravity."},
+    {"slide_number": 8, "type": "content", "heading": "One Time for the Planet", "body": "Around 400 atomic clocks in labs worldwide feed into Coordinated Universal Time (UTC). Their weighted average becomes the world's shared time."},
+    {"slide_number": 9, "type": "content", "heading": "Why You Depend on Them", "body": "GPS satellites carry atomic clocks. A one-microsecond error becomes a 300-meter position error. Banks, power grids, and phone networks also rely on them."},
+    {"slide_number": 10, "type": "closing", "heading": "Happy New Year, Precisely", "body": "When the countdown hits zero, thank the atoms. Their steady beat keeps our whole world in sync."}
+  ]
+}
