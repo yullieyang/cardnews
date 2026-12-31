@@ -1,0 +1,16 @@
+{
+  "title": "The Science of Champagne Bubbles",
+  "theme_color": "#C9972B",
+  "slides": [
+    {"slide_number": 1, "type": "title", "heading": "The Science of Champagne Bubbles", "body": "What really happens inside your glass at midnight"},
+    {"slide_number": 2, "type": "content", "heading": "A Bottle Under Pressure", "body": "A champagne bottle holds about 5 to 6 atmospheres of pressure, roughly double a car tire. That pressure keeps carbon dioxide dissolved in the wine."},
+    {"slide_number": 3, "type": "content", "heading": "Born from Fermentation", "body": "The gas comes from a second fermentation inside the sealed bottle. Yeast eats added sugar and produces alcohol and CO2, which has nowhere to escape."},
+    {"slide_number": 4, "type": "content", "heading": "The Pop of the Cork", "body": "A cork can leave the bottle at up to 50 mph. As pressure drops, a cold mist of CO2 and water vapor briefly appears at the neck."},
+    {"slide_number": 5, "type": "content", "heading": "Bubbles Need a Starting Point", "body": "Bubbles do not form from nothing. They grow at tiny imperfections, such as cellulose fibers left by cloth or paper, that trap pockets of gas."},
+    {"slide_number": 6, "type": "content", "heading": "Why Bubbles Rise in Chains", "body": "Each flaw releases a steady stream of bubbles. They form the elegant strings you see rising from the same spots in the glass."},
+    {"slide_number": 7, "type": "content", "heading": "Growing on the Way Up", "body": "Bubbles expand as they climb, collecting more dissolved CO2. Their rise speeds up as they grow, which spaces them out in the chain."},
+    {"slide_number": 8, "type": "content", "heading": "The Fizz You Can Hear", "body": "When bubbles burst at the surface, they launch tiny droplets into the air. This makes the crackling sound and carries aroma to your nose."},
+    {"slide_number": 9, "type": "content", "heading": "Glass Shape Matters", "body": "Tall, narrow flutes keep bubbles rising longer and focus aroma. Wider glasses release gas faster but let the wine's flavors open up."},
+    {"slide_number": 10, "type": "closing", "heading": "Raise a Glass to Physics", "body": "Every sparkle is pressure, gas, and tiny flaws working together. Happy New Year!"}
+  ]
+}
