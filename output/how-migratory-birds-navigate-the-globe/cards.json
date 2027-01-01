@@ -1,0 +1,16 @@
+{
+  "title": "How Migratory Birds Navigate the Globe",
+  "theme_color": "#1E88A8",
+  "slides": [
+    {"slide_number": 1, "type": "title", "heading": "How Migratory Birds Navigate the Globe", "body": "Thousands of miles, no map, no GPS. Here is how they find their way."},
+    {"slide_number": 2, "type": "content", "heading": "Epic Journeys", "body": "The Arctic tern flies about 44,000 miles a year between poles. The bar-tailed godwit has flown 7,000 miles nonstop across the Pacific without eating."},
+    {"slide_number": 3, "type": "content", "heading": "A Built-In Compass", "body": "Birds sense Earth's magnetic field. It tells them direction and even latitude, based on the angle of the field lines."},
+    {"slide_number": 4, "type": "content", "heading": "Seeing Magnetism?", "body": "A protein in the eye called cryptochrome may react to light and magnetic fields. Birds may literally see a pattern overlaid on their vision."},
+    {"slide_number": 5, "type": "content", "heading": "Quantum Biology", "body": "The leading theory involves radical pairs, electrons whose quantum spin states are nudged by magnetic fields. It is one of nature's strangest sensors."},
+    {"slide_number": 6, "type": "content", "heading": "Reading the Sun", "body": "By day, birds use the sun's position and adjust for time using an internal clock. Polarized light near sunset helps calibrate their compass."},
+    {"slide_number": 7, "type": "content", "heading": "Star Maps at Night", "body": "Many songbirds migrate at night. Young indigo buntings learn the rotation of the night sky around the North Star before their first flight."},
+    {"slide_number": 8, "type": "content", "heading": "Smell and Landmarks", "body": "Coastlines, rivers, and mountains act as road signs. Some seabirds also follow scent maps across open ocean."},
+    {"slide_number": 9, "type": "content", "heading": "Born Knowing", "body": "Young cuckoos migrate alone, without parents to follow. Their route is encoded in their genes, then refined by experience."},
+    {"slide_number": 10, "type": "closing", "heading": "Nature's Navigation Masters", "body": "Magnetism, sun, stars, and smell work together. Next time you see a flock overhead, remember the invisible map guiding it."}
+  ]
+}
