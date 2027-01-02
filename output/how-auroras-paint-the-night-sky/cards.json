@@ -1,0 +1,16 @@
+{
+  "title": "How Auroras Paint the Night Sky",
+  "theme_color": "#1FA67A",
+  "slides": [
+    {"slide_number": 1, "type": "title", "heading": "How Auroras Paint the Night Sky", "body": "The physics behind the northern and southern lights"},
+    {"slide_number": 2, "type": "content", "heading": "It Starts at the Sun", "body": "The Sun constantly streams charged particles into space. This flow, called the solar wind, travels at roughly 400 km per second."},
+    {"slide_number": 3, "type": "content", "heading": "Earth's Magnetic Shield", "body": "Earth's magnetic field deflects most of the solar wind. Some particles get trapped and funneled toward the polar regions."},
+    {"slide_number": 4, "type": "content", "heading": "Collisions in the Sky", "body": "Charged particles slam into gas atoms in the upper atmosphere. Each collision pumps energy into the atom."},
+    {"slide_number": 5, "type": "content", "heading": "Energy Becomes Light", "body": "Excited atoms release their extra energy as photons. That burst of light is what we see glowing overhead."},
+    {"slide_number": 6, "type": "content", "heading": "Oxygen Makes Green and Red", "body": "Oxygen around 100 km up glows the classic green. Higher up, above 200 km, it glows rare deep red."},
+    {"slide_number": 7, "type": "content", "heading": "Nitrogen Adds Purple and Blue", "body": "Nitrogen molecules produce blue and violet edges. They often appear along the bottom fringe of strong displays."},
+    {"slide_number": 8, "type": "content", "heading": "Solar Storms Boost the Show", "body": "Coronal mass ejections send huge bursts of plasma toward Earth. Strong storms push auroras far south of their usual zones."},
+    {"slide_number": 9, "type": "content", "heading": "Auroras Exist on Other Planets", "body": "Jupiter and Saturn have powerful auroras at their poles. Jupiter's are so energetic they shine in X-rays."},
+    {"slide_number": 10, "type": "closing", "heading": "A Light Show Powered by the Sun", "body": "Solar particles, magnetic fields and atmospheric gases team up to create it. Check aurora forecasts and look north on a dark night."}
+  ]
+}
